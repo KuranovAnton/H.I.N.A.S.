@@ -1,0 +1,47 @@
+﻿<Window x:Class="H.I.N.A.S_.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:H.I.N.A.S_"
+        mc:Ignorable="d"
+        Title="MainWindow" SizeToContent="WidthAndHeight" ResizeMode="NoResize">
+
+    <!-- Ваша разметка -->
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="504"/>
+            <ColumnDefinition Width="143"/>
+            <ColumnDefinition Width="953"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="694"></RowDefinition>
+            <RowDefinition Height="206"></RowDefinition>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Grid.Column="0" Grid.RowSpan="2">
+            <Border.Background>
+                <ImageBrush ImageSource="images/BgMenu.png"/>
+            </Border.Background>
+            <Canvas>
+                <Button Content="Планер путешествий" Width="401" Height="106" HorizontalAlignment="Left" VerticalAlignment="Top" Canvas.Left="52" Canvas.Top="150" FontFamily="Marck Script"
+FontSize="30"
+FontWeight="Regular"
+FontStyle="Oblique"
+Background="Transparent" Foreground="#FFFBF4" BorderBrush="#FFFBF4" BorderThickness="5" Click="NavigateToPlaner_Click"></Button>
+                <Image Source="images/Logo.png" Canvas.Left="205" Canvas.Top="74" Height="118" Width="94"></Image>
+            </Canvas>
+        </Border>
+        <Border Grid.Row="0" Grid.Column="1" Grid.RowSpan="2">
+            <Border.Background>
+                <ImageBrush ImageSource="/Views/images/Legend.png"/>
+            </Border.Background>
+        </Border>
+        <Border Grid.Row="0" Grid.Column="2" Grid.RowSpan="2">
+            <Border.Background>
+                <ImageBrush ImageSource="images/BgMapRes.png"></ImageBrush>
+            </Border.Background>
+        </Border>
+        <Canvas/>
+    </Grid>
+</Window>
